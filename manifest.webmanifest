@@ -1,0 +1,61 @@
+{
+  "name": "Industri@l",
+  "short_name": "Industri@l",
+  "lang": "es",
+  "description": "Industri@l: cliente, proyecto y pedido.",
+  "id": "/agp-industrial/index.html",
+  "scope": "/agp-industrial/",
+  "start_url": "/agp-industrial/index.html",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#2B2B2B",
+  "theme_color": "#2B2B2B",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "industrial-icon-48.svg",
+      "sizes": "48x48",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "industrial-icon-96.svg",
+      "sizes": "96x96",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "industrial-icon-144.svg",
+      "sizes": "144x144",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "industrial-icon-180.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "industrial-icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "industrial-icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "industrial-icon-maskable-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
